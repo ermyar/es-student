@@ -8,3 +8,4 @@
 
 extern char __flash_binary_start;
 void mem_info();
+void fw_info();

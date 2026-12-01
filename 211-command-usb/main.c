@@ -13,6 +13,7 @@
 #include <string.h>
 #include "device.h"
 #include "memory.h"
+#include "command.h"
 
 const uint BUTTON_PIN = 15;
 const uint DEBOUNCE_MS = 50;
@@ -52,12 +53,9 @@ void cmd_mem_info(void) {
   mem_info();
 }
 
-typedef void (*command_handler_t)(void);
-
-struct command_t {
-  const char *name;
-  command_handler_t handler;
-};
+void cmd_fw_info(void) {
+  fw_info();
+}
 
 const struct command_t commands[] = {
   { "enable", cmd_enable},
@@ -65,12 +63,14 @@ const struct command_t commands[] = {
   {"info", cmd_info},
   {"version", cmd_version},
   {"ping", cmd_ping},
-  {"mem_info", cmd_mem_info}
+  {"mem_info", cmd_mem_info},
+  {"fw_info", cmd_fw_info}
 };
 
+const uint command_count = sizeof(commands) / sizeof(commands[0]);
+
 void handle_command(const char* cmd) {
-  size_t commands_len = sizeof(commands) / sizeof(commands[0]);
-  for (size_t i = 0; i < commands_len; ++i) {
+  for (size_t i = 0; i < command_count; ++i) {
     if (strcmp(commands[i].name, cmd) == 0) {
       if (commands[i].handler != NULL) {
         commands[i].handler();
@@ -78,6 +78,7 @@ void handle_command(const char* cmd) {
       }
     }
   }
+
   LOG_ERR("unknown command: %s\n", cmd);
 }
 

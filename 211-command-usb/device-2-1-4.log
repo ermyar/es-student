@@ -1,0 +1,85 @@
+задание: 2.1.4
+проект: 211-command-usb
+устройство: 2e8a:000a
+серийный номер: 504434042886521C
+порт: /dev/ttyACM0
+начало: 2026-12-02T02:44:33
+   0.000 --> fw_info
+   0.006 <-- dbg read_line:92 got f
+   0.057 <-- fdbg read_line:92 got w
+   0.107 <-- wdbg read_line:92 got _
+   0.157 <-- _dbg read_line:92 got i
+   0.207 <-- idbg read_line:92 got n
+   0.257 <-- ndbg read_line:92 got f
+   0.306 <-- fdbg read_line:92 got o
+   0.358 <-- odbg read_line:92 got
+   0.359 <-- object          address     value
+   0.360 <-- main            0x100004a5  0xb5f8
+   0.361 <-- fw_info         0x100006c5  0x4b3c
+   0.362 <-- commands        0x10007c14
+   0.363 <-- - enable        0x10000281
+   0.364 <-- - disable       0x100002bd
+   0.365 <-- - info          0x100002f9
+   0.365 <-- - version       0x10000301
+   0.366 <-- - ping          0x10000309
+   0.367 <-- - mem_info      0x10000319
+   0.367 <-- - fw_info       0x10000321
+   0.369 <-- DEVICE_PROJECT  0x10007768  211-command-usb
+   0.370 <-- DEVICE_BOARD    0x100077bc  pico
+   0.371 <-- data_variable   0x20000f58  101
+   0.372 <-- bss_variable    0x20001e54  1
+   0.372 <-- stack_variable  0x20041f9c  1946
+   0.373 <-- heap_variable   0x20002730  1951
+   2.376 --> fw_info
+   2.408 <-- dbg read_line:92 got f
+   2.458 <-- fdbg read_line:92 got w
+   2.509 <-- wdbg read_line:92 got _
+   2.559 <-- _dbg read_line:92 got i
+   2.609 <-- idbg read_line:92 got n
+   2.659 <-- ndbg read_line:92 got f
+   2.710 <-- fdbg read_line:92 got o
+   2.760 <-- odbg read_line:92 got
+   2.761 <-- object          address     value
+   2.761 <-- main            0x100004a5  0xb5f8
+   2.762 <-- fw_info         0x100006c5  0x4b3c
+   2.763 <-- commands        0x10007c14
+   2.763 <-- - enable        0x10000281
+   2.764 <-- - disable       0x100002bd
+   2.765 <-- - info          0x100002f9
+   2.765 <-- - version       0x10000301
+   2.766 <-- - ping          0x10000309
+   2.767 <-- - mem_info      0x10000319
+   2.767 <-- - fw_info       0x10000321
+   2.768 <-- DEVICE_PROJECT  0x10007768  211-command-usb
+   2.769 <-- DEVICE_BOARD    0x100077bc  pico
+   2.770 <-- data_variable   0x20000f58  102
+   2.771 <-- bss_variable    0x20001e54  2
+   2.772 <-- stack_variable  0x20041f9c  1946
+   2.773 <-- heap_variable   0x20002730  1951
+   4.775 --> fw_info
+   4.811 <-- dbg read_line:92 got f
+   4.861 <-- fdbg read_line:92 got w
+   4.912 <-- wdbg read_line:92 got _
+   4.962 <-- _dbg read_line:92 got i
+   5.012 <-- idbg read_line:92 got n
+   5.062 <-- ndbg read_line:92 got f
+   5.112 <-- fdbg read_line:92 got o
+   5.163 <-- odbg read_line:92 got
+   5.164 <-- object          address     value
+   5.164 <-- main            0x100004a5  0xb5f8
+   5.165 <-- fw_info         0x100006c5  0x4b3c
+   5.166 <-- commands        0x10007c14
+   5.167 <-- - enable        0x10000281
+   5.167 <-- - disable       0x100002bd
+   5.168 <-- - info          0x100002f9
+   5.169 <-- - version       0x10000301
+   5.169 <-- - ping          0x10000309
+   5.170 <-- - mem_info      0x10000319
+   5.171 <-- - fw_info       0x10000321
+   5.172 <-- DEVICE_PROJECT  0x10007768  211-command-usb
+   5.172 <-- DEVICE_BOARD    0x100077bc  pico
+   5.173 <-- data_variable   0x20000f58  103
+   5.174 <-- bss_variable    0x20001e54  3
+   5.174 <-- stack_variable  0x20041f9c  1946
+   5.175 <-- heap_variable   0x20002730  1951
+итог: отправлено команд 3, принято строк 75
