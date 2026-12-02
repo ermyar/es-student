@@ -1,0 +1,23 @@
+задание: 2.1.5
+проект: 211-command-usb
+устройство: 2e8a:000a
+серийный номер: 504434042886521C
+порт: /dev/ttyACM0
+начало: 2026-12-02T12:17:44
+   0.000 --> dev_info
+   0.042 <-- dbg read_line:97 got d
+   0.092 <-- ddbg read_line:97 got e
+   0.142 <-- edbg read_line:97 got v
+   0.192 <-- vdbg read_line:97 got _
+   0.243 <-- _dbg read_line:97 got i
+   0.293 <-- idbg read_line:97 got n
+   0.343 <-- ndbg read_line:97 got f
+   0.393 <-- fdbg read_line:97 got o
+   0.443 <-- odbg read_line:97 got
+   0.444 <-- struct          address     size offset value
+   0.445 <-- device_card     0x20000f58    20
+   0.447 <-- - version       0x20000f58     4      0 0x00010000
+   0.448 <-- - name          0x20000f5c    13      4 es-cmd-usb
+   0.450 <-- - revision      0x20000f69     1     17 2
+   0.951 <-- fields 18, sizeof 20, padding 2
+итог: отправлено команд 1, принято строк 15
