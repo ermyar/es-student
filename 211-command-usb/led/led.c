@@ -24,3 +24,7 @@ void led_toggle() {
 bool led_is_on() {
   return led_state;
 }
+
+uint led_pin(void) {
+  return LED_PIN;
+}

@@ -8,6 +8,7 @@ void led_init();
 void led_set(bool);
 void led_toggle();
 bool led_is_on();
+uint led_pin(void);
 
 #endif
 

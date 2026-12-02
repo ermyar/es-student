@@ -1,0 +1,82 @@
+задание: 2.1.6
+проект: 211-command-usb
+устройство: 2e8a:000a
+серийный номер: 504434042886521C
+порт: /dev/ttyACM0
+начало: 2026-12-02T13:45:26
+   0.000 --> boot_info
+   0.003 <-- dbg read_line:102 got b
+   0.054 <-- bdbg read_line:102 got o
+   0.103 <-- odbg read_line:102 got o
+   0.153 <-- odbg read_line:102 got t
+   0.204 <-- tdbg read_line:102 got _
+   0.254 <-- _dbg read_line:102 got i
+   0.304 <-- idbg read_line:102 got n
+   0.355 <-- ndbg read_line:102 got f
+   0.405 <-- fdbg read_line:102 got o
+   0.455 <-- odbg read_line:102 got
+   0.456 <-- vector table   0x10000100
+   0.456 <-- stack top    0x20042000
+   0.457 <-- reset        0x100001f7
+   0.458 <-- reset (even) 0x100001f6
+   0.458 <-- gpio in        0xd0000004
+   0.459 <-- led bit      0
+   0.459 <-- gpio_get     0
+   2.462 --> enable
+   2.505 <-- dbg read_line:102 got e
+   2.556 <-- edbg read_line:102 got n
+   2.605 <-- ndbg read_line:102 got a
+   2.655 <-- adbg read_line:102 got b
+   2.705 <-- bdbg read_line:102 got l
+   2.756 <-- ldbg read_line:102 got e
+   2.806 <-- edbg read_line:102 got
+   2.806 <-- led on
+   2.806 <-- inf cmd_enable:32 led on
+   4.809 --> boot_info
+   4.857 <-- dbg read_line:102 got b
+   4.907 <-- bdbg read_line:102 got o
+   4.957 <-- odbg read_line:102 got o
+   5.007 <-- odbg read_line:102 got t
+   5.057 <-- tdbg read_line:102 got _
+   5.108 <-- _dbg read_line:102 got i
+   5.157 <-- idbg read_line:102 got n
+   5.207 <-- ndbg read_line:102 got f
+   5.258 <-- fdbg read_line:102 got o
+   5.308 <-- odbg read_line:102 got
+   5.310 <-- vector table   0x10000100
+   5.310 <-- stack top    0x20042000
+   5.311 <-- reset        0x100001f7
+   5.312 <-- reset (even) 0x100001f6
+   5.312 <-- gpio in        0xd0000004
+   5.313 <-- led bit      1
+   5.313 <-- gpio_get     1
+   6.815 --> disable
+   6.859 <-- dbg read_line:102 got d
+   6.909 <-- ddbg read_line:102 got i
+   6.959 <-- idbg read_line:102 got s
+   7.009 <-- sdbg read_line:102 got a
+   7.059 <-- adbg read_line:102 got b
+   7.109 <-- bdbg read_line:102 got l
+   7.159 <-- ldbg read_line:102 got e
+   7.209 <-- edbg read_line:102 got
+   7.210 <-- led off
+   7.211 <-- inf cmd_disable:37 led off
+   9.213 --> boot_info
+   9.260 <-- dbg read_line:102 got b
+   9.310 <-- bdbg read_line:102 got o
+   9.360 <-- odbg read_line:102 got o
+   9.410 <-- odbg read_line:102 got t
+   9.461 <-- tdbg read_line:102 got _
+   9.511 <-- _dbg read_line:102 got i
+   9.561 <-- idbg read_line:102 got n
+   9.611 <-- ndbg read_line:102 got f
+   9.661 <-- fdbg read_line:102 got o
+   9.711 <-- odbg read_line:102 got
+   9.712 <-- vector table   0x10000100
+   9.713 <-- stack top    0x20042000
+   9.713 <-- reset        0x100001f7
+   9.714 <-- reset (even) 0x100001f6
+   9.715 <-- gpio in        0xd0000004
+   9.715 <-- led bit      0
+   9.715 <-- gpio_get     0
+итог: отправлено команд 5, принято строк 70
