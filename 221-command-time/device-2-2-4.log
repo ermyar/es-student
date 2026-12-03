@@ -1,0 +1,150 @@
+задание: 2.2.4
+проект: 221-command-time
+устройство: 2e8a:000a
+серийный номер: 504434042886521C
+порт: /dev/ttyACM0
+начало: 2026-12-03T16:48:25
+   0.000 --> main_time_reset
+   0.002 <-- dbg read_line:143 got m
+   0.003 <-- mdbg read_line:143 got a
+   0.004 <-- adbg read_line:143 got i
+   0.004 <-- idbg read_line:143 got n
+   0.005 <-- ndbg read_line:143 got _
+   0.005 <-- _dbg read_line:143 got t
+   0.006 <-- tdbg read_line:143 got i
+   0.006 <-- idbg read_line:143 got m
+   0.007 <-- mdbg read_line:143 got e
+   0.007 <-- edbg read_line:143 got _
+   0.008 <-- _dbg read_line:143 got r
+   0.009 <-- rdbg read_line:143 got e
+   0.009 <-- edbg read_line:143 got s
+   0.010 <-- sdbg read_line:143 got e
+   0.010 <-- edbg read_line:143 got t
+   0.011 <-- tdbg read_line:143 got
+   0.214 <-- led off
+   0.714 <-- led on
+   1.214 <-- led off
+   1.714 <-- led on
+   2.115 --> main_time_exec
+   2.116 <-- dbg read_line:143 got m
+   2.117 <-- mdbg read_line:143 got a
+   2.118 <-- adbg read_line:143 got i
+   2.119 <-- idbg read_line:143 got n
+   2.120 <-- ndbg read_line:143 got _
+   2.121 <-- _dbg read_line:143 got t
+   2.122 <-- tdbg read_line:143 got i
+   2.123 <-- idbg read_line:143 got m
+   2.124 <-- mdbg read_line:143 got e
+   2.125 <-- edbg read_line:143 got _
+   2.126 <-- _dbg read_line:143 got e
+   2.127 <-- edbg read_line:143 got x
+   2.127 <-- xdbg read_line:143 got e
+   2.128 <-- edbg read_line:143 got c
+   2.129 <-- cdbg read_line:143 got
+   2.131 <-- iteration avg 2.64 us, max 232 us
+   2.214 <-- led off
+   2.714 <-- led on
+   3.214 <-- led off
+   3.214 --> calc_pi
+   3.215 <-- dbg read_line:143 got c
+   3.216 <-- cdbg read_line:143 got a
+   3.217 <-- adbg read_line:143 got l
+   3.218 <-- ldbg read_line:143 got c
+   3.219 <-- cdbg read_line:143 got _
+   3.220 <-- _dbg read_line:143 got p
+   3.221 <-- pdbg read_line:143 got i
+   3.222 <-- idbg read_line:143 got
+   6.796 <-- pi: 3.14159165
+   6.796 <-- time: 3579 ms
+   6.797 <-- led on
+   7.296 <-- led off
+   7.796 <-- led on
+   8.296 <-- led off
+   8.796 <-- led on
+   9.296 <-- led off
+   9.296 --> main_time_exec
+   9.297 <-- dbg read_line:143 got m
+   9.297 <-- mdbg read_line:143 got a
+   9.298 <-- adbg read_line:143 got i
+   9.299 <-- idbg read_line:143 got n
+   9.300 <-- ndbg read_line:143 got _
+   9.300 <-- _dbg read_line:143 got t
+   9.301 <-- tdbg read_line:143 got i
+   9.302 <-- idbg read_line:143 got m
+   9.302 <-- mdbg read_line:143 got e
+   9.303 <-- edbg read_line:143 got _
+   9.304 <-- _dbg read_line:143 got e
+   9.304 <-- edbg read_line:143 got x
+   9.305 <-- xdbg read_line:143 got e
+   9.306 <-- edbg read_line:143 got c
+   9.307 <-- cdbg read_line:143 got
+   9.308 <-- iteration avg 3.98 us, max 3580282 us
+   9.796 <-- led on
+  10.296 <-- led off
+  10.796 <-- led on
+  11.296 <-- led off
+  11.796 <-- led on
+  12.296 <-- led off
+  12.796 <-- led on
+  13.296 <-- led off
+  13.796 <-- led on
+  14.296 <-- led off
+  14.496 --> main_time_exec
+  14.498 <-- dbg read_line:143 got m
+  14.500 <-- mdbg read_line:143 got a
+  14.501 <-- adbg read_line:143 got i
+  14.502 <-- idbg read_line:143 got n
+  14.503 <-- ndbg read_line:143 got _
+  14.504 <-- _dbg read_line:143 got t
+  14.505 <-- tdbg read_line:143 got i
+  14.507 <-- idbg read_line:143 got m
+  14.508 <-- mdbg read_line:143 got e
+  14.509 <-- edbg read_line:143 got _
+  14.510 <-- _dbg read_line:143 got e
+  14.511 <-- edbg read_line:143 got x
+  14.513 <-- xdbg read_line:143 got e
+  14.514 <-- edbg read_line:143 got c
+  14.515 <-- cdbg read_line:143 got
+  14.516 <-- iteration avg 2.81 us, max 3580282 us
+  14.796 <-- led on
+  15.296 <-- led off
+  15.697 --> main_time_reset
+  15.698 <-- dbg read_line:143 got m
+  15.699 <-- mdbg read_line:143 got a
+  15.701 <-- adbg read_line:143 got i
+  15.702 <-- idbg read_line:143 got n
+  15.703 <-- ndbg read_line:143 got _
+  15.703 <-- _dbg read_line:143 got t
+  15.705 <-- tdbg read_line:143 got i
+  15.706 <-- idbg read_line:143 got m
+  15.708 <-- mdbg read_line:143 got e
+  15.709 <-- edbg read_line:143 got _
+  15.710 <-- _dbg read_line:143 got r
+  15.711 <-- rdbg read_line:143 got e
+  15.711 <-- edbg read_line:143 got s
+  15.712 <-- sdbg read_line:143 got e
+  15.713 <-- edbg read_line:143 got t
+  15.713 <-- tdbg read_line:143 got
+  15.796 <-- led on
+  16.296 <-- led off
+  16.796 <-- led on
+  16.796 --> main_time_exec
+  16.797 <-- dbg read_line:143 got m
+  16.798 <-- mdbg read_line:143 got a
+  16.800 <-- adbg read_line:143 got i
+  16.800 <-- idbg read_line:143 got n
+  16.801 <-- ndbg read_line:143 got _
+  16.802 <-- _dbg read_line:143 got t
+  16.803 <-- tdbg read_line:143 got i
+  16.804 <-- idbg read_line:143 got m
+  16.805 <-- mdbg read_line:143 got e
+  16.806 <-- edbg read_line:143 got _
+  16.807 <-- _dbg read_line:143 got e
+  16.807 <-- edbg read_line:143 got x
+  16.808 <-- xdbg read_line:143 got e
+  16.809 <-- edbg read_line:143 got c
+  16.809 <-- cdbg read_line:143 got
+  16.811 <-- iteration avg 2.79 us, max 240 us
+  17.296 <-- led off
+  17.795 <-- led on
+итог: отправлено команд 7, принято строк 136
