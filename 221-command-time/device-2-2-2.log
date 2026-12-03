@@ -1,0 +1,122 @@
+задание: 2.2.2
+проект: 221-command-time
+устройство: 2e8a:000a
+серийный номер: 504434042886521C
+порт: /dev/ttyACM0
+начало: 2026-12-03T14:34:36
+   0.000 --> uptime
+   0.002 <-- dbg read_line:103 got u
+   0.004 <-- udbg read_line:103 got p
+   0.005 <-- pdbg read_line:103 got t
+   0.007 <-- tdbg read_line:103 got i
+   0.008 <-- idbg read_line:103 got m
+   0.010 <-- mdbg read_line:103 got e
+   0.012 <-- edbg read_line:103 got
+   0.013 <-- uptime: 5586 ms
+   0.414 --> boot_info
+   0.415 <-- dbg read_line:103 got b
+   0.416 <-- bdbg read_line:103 got o
+   0.417 <-- odbg read_line:103 got o
+   0.418 <-- odbg read_line:103 got t
+   0.418 <-- tdbg read_line:103 got _
+   0.419 <-- _dbg read_line:103 got i
+   0.420 <-- idbg read_line:103 got n
+   0.420 <-- ndbg read_line:103 got f
+   0.421 <-- fled off
+   0.421 <-- dbg read_line:103 got o
+   0.422 <-- odbg read_line:103 got
+   0.422 <-- vector table   0x10000100
+   0.423 <-- stack top    0x20042000
+   0.423 <-- reset        0x100001f7
+   0.424 <-- reset (even) 0x100001f6
+   0.424 <-- gpio in        0xd0000004
+   0.425 <-- led bit      0
+   0.425 <-- gpio_get     0
+   0.826 --> uptime
+   0.828 <-- dbg read_line:103 got u
+   0.828 <-- udbg read_line:103 got p
+   0.829 <-- pdbg read_line:103 got t
+   0.829 <-- tdbg read_line:103 got i
+   0.830 <-- idbg read_line:103 got m
+   0.831 <-- mdbg read_line:103 got e
+   0.831 <-- edbg read_line:103 got
+   0.832 <-- uptime: 6412 ms
+   0.915 <-- led on
+   1.316 --> boot_info
+   1.317 <-- dbg read_line:103 got b
+   1.319 <-- bdbg read_line:103 got o
+   1.320 <-- odbg read_line:103 got o
+   1.321 <-- odbg read_line:103 got t
+   1.321 <-- tdbg read_line:103 got _
+   1.322 <-- _dbg read_line:103 got i
+   1.323 <-- idbg read_line:103 got n
+   1.324 <-- ndbg read_line:103 got f
+   1.324 <-- fdbg read_line:103 got o
+   1.325 <-- odbg read_line:103 got
+   1.326 <-- vector table   0x10000100
+   1.326 <-- stack top    0x20042000
+   1.327 <-- reset        0x100001f7
+   1.328 <-- reset (even) 0x100001f6
+   1.329 <-- gpio in        0xd0000004
+   1.330 <-- led bit      1
+   1.330 <-- gpio_get     1
+   1.415 <-- led off
+   1.816 --> uptime
+   1.817 <-- dbg read_line:103 got u
+   1.818 <-- udbg read_line:103 got p
+   1.818 <-- pdbg read_line:103 got t
+   1.819 <-- tdbg read_line:103 got i
+   1.819 <-- idbg read_line:103 got m
+   1.820 <-- mdbg read_line:103 got e
+   1.820 <-- edbg read_line:103 got
+   1.820 <-- uptime: 7402 ms
+   1.915 <-- led on
+   2.316 --> boot_info
+   2.317 <-- dbg read_line:103 got b
+   2.318 <-- bdbg read_line:103 got o
+   2.319 <-- odbg read_line:103 got o
+   2.319 <-- odbg read_line:103 got t
+   2.320 <-- tdbg read_line:103 got _
+   2.321 <-- _dbg read_line:103 got i
+   2.321 <-- idbg read_line:103 got n
+   2.322 <-- ndbg read_line:103 got f
+   2.323 <-- fdbg read_line:103 got o
+   2.323 <-- odbg read_line:103 got
+   2.324 <-- vector table   0x10000100
+   2.325 <-- stack top    0x20042000
+   2.325 <-- reset        0x100001f7
+   2.326 <-- reset (even) 0x100001f6
+   2.327 <-- gpio in        0xd0000004
+   2.327 <-- led bit      1
+   2.328 <-- gpio_get     1
+   2.415 <-- led off
+   2.816 --> uptime
+   2.817 <-- dbg read_line:103 got u
+   2.818 <-- udbg read_line:103 got p
+   2.819 <-- pdbg read_line:103 got t
+   2.820 <-- tdbg read_line:103 got i
+   2.821 <-- idbg read_line:103 got m
+   2.822 <-- mdbg read_line:103 got e
+   2.822 <-- edbg read_line:103 got
+   2.823 <-- uptime: 8402 ms
+   2.915 <-- led on
+   3.316 --> boot_info
+   3.317 <-- dbg read_line:103 got b
+   3.317 <-- bdbg read_line:103 got o
+   3.318 <-- odbg read_line:103 got o
+   3.318 <-- odbg read_line:103 got t
+   3.319 <-- tdbg read_line:103 got _
+   3.319 <-- _dbg read_line:103 got i
+   3.320 <-- idbg read_line:103 got n
+   3.320 <-- ndbg read_line:103 got f
+   3.321 <-- fdbg read_line:103 got o
+   3.321 <-- odbg read_line:103 got
+   3.322 <-- vector table   0x10000100
+   3.322 <-- stack top    0x20042000
+   3.323 <-- reset        0x100001f7
+   3.323 <-- reset (even) 0x100001f6
+   3.324 <-- gpio in        0xd0000004
+   3.324 <-- led bit      1
+   3.325 <-- gpio_get     1
+   3.415 <-- led off
+итог: отправлено команд 8, принято строк 107
