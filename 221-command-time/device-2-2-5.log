@@ -1,0 +1,260 @@
+задание: 2.2.5
+проект: 221-command-time
+устройство: 2e8a:000a
+серийный номер: 504434042886521C
+порт: /dev/ttyACM0
+начало: 2026-12-03T17:10:25
+   0.000 --> clk_info
+   0.002 <-- dbg read_line:153 got c
+   0.002 <-- cdbg read_line:153 got l
+   0.003 <-- ldbg read_line:153 got k
+   0.004 <-- kdbg read_line:153 got _
+   0.005 <-- _dbg read_line:153 got i
+   0.006 <-- idbg read_line:153 got n
+   0.007 <-- ndbg read_line:153 got f
+   0.007 <-- fdbg read_line:153 got o
+   0.008 <-- odbg read_line:153 got
+   0.009 <-- signal     set_khz measured_khz
+   0.010 <-- clk_ref      12000        12001
+   0.012 <-- clk_sys     125000       125000
+   0.013 <-- clk_peri    125000       125000
+   0.014 <-- clk_usb      48000        48000
+   0.015 <-- clk_adc      48000        48000
+   0.017 <-- rosc             -         5241
+   0.121 <-- led on
+   0.621 <-- led off
+   1.022 --> main_time_reset
+   1.022 <-- dbg read_line:153 got m
+   1.023 <-- mdbg read_line:153 got a
+   1.024 <-- adbg read_line:153 got i
+   1.025 <-- idbg read_line:153 got n
+   1.026 <-- ndbg read_line:153 got _
+   1.027 <-- _dbg read_line:153 got t
+   1.029 <-- tdbg read_line:153 got i
+   1.030 <-- idbg read_line:153 got m
+   1.030 <-- mdbg read_line:153 got e
+   1.031 <-- edbg read_line:153 got _
+   1.032 <-- _dbg read_line:153 got r
+   1.033 <-- rdbg read_line:153 got e
+   1.034 <-- edbg read_line:153 got s
+   1.035 <-- sdbg read_line:153 got e
+   1.036 <-- edbg read_line:153 got t
+   1.037 <-- tdbg read_line:153 got
+   1.121 <-- led on
+   1.621 <-- led off
+   2.121 <-- led on
+   2.621 <-- led off
+   3.022 --> main_time_exec
+   3.023 <-- dbg read_line:153 got m
+   3.024 <-- mdbg read_line:153 got a
+   3.026 <-- adbg read_line:153 got i
+   3.027 <-- idbg read_line:153 got n
+   3.029 <-- ndbg read_line:153 got _
+   3.030 <-- _dbg read_line:153 got t
+   3.031 <-- tdbg read_line:153 got i
+   3.032 <-- idbg read_line:153 got m
+   3.033 <-- mdbg read_line:153 got e
+   3.034 <-- edbg read_line:153 got _
+   3.035 <-- _dbg read_line:153 got e
+   3.036 <-- edbg read_line:153 got x
+   3.037 <-- xdbg read_line:153 got e
+   3.038 <-- edbg read_line:153 got c
+   3.039 <-- cdbg read_line:153 got
+   3.040 <-- iteration avg 2.73 us, max 269 us
+   3.121 <-- led on
+   3.621 <-- led off
+   4.121 <-- led on
+   4.121 --> calc_pi
+   4.122 <-- dbg read_line:153 got c
+   4.123 <-- cdbg read_line:153 got a
+   4.124 <-- adbg read_line:153 got l
+   4.125 <-- ldbg read_line:153 got c
+   4.126 <-- cdbg read_line:153 got _
+   4.127 <-- _dbg read_line:153 got p
+   4.127 <-- pdbg read_line:153 got i
+   4.129 <-- idbg read_line:153 got
+   7.704 <-- pi: 3.14159165
+   7.704 <-- time: 3579 ms
+   7.705 <-- led off
+   8.203 <-- led on
+   8.703 <-- led off
+   9.203 <-- led on
+   9.703 <-- led off
+  10.203 <-- led on
+  10.203 --> clk_sys_low
+  10.205 <-- dbg read_line:153 got c
+  10.207 <-- cdbg read_line:153 got l
+  10.208 <-- ldbg read_line:153 got k
+  10.210 <-- kdbg read_line:153 got _
+  10.212 <-- _dbg read_line:153 got s
+  10.213 <-- sdbg read_line:153 got y
+  10.215 <-- ydbg read_line:153 got s
+  10.217 <-- sdbg read_line:153 got _
+  10.218 <-- _dbg read_line:153 got l
+  10.219 <-- ldbg read_line:153 got o
+  10.220 <-- odbg read_line:153 got w
+  10.221 <-- wdbg read_line:153 got
+  10.222 <-- inf clk_sys_set:31 clk_sys 62500 kHz
+  10.703 <-- led off
+  11.203 <-- led on
+  11.403 --> clk_info
+  11.405 <-- dbg read_line:153 got c
+  11.406 <-- cdbg read_line:153 got l
+  11.408 <-- ldbg read_line:153 got k
+  11.409 <-- kdbg read_line:153 got _
+  11.411 <-- _dbg read_line:153 got i
+  11.412 <-- idbg read_line:153 got n
+  11.413 <-- ndbg read_line:153 got f
+  11.415 <-- fdbg read_line:153 got o
+  11.417 <-- odbg read_line:153 got
+  11.418 <-- signal     set_khz measured_khz
+  11.420 <-- clk_ref      12000        12002
+  11.421 <-- clk_sys      62500        62500
+  11.422 <-- clk_peri     48000        48000
+  11.424 <-- clk_usb      48000        48000
+  11.425 <-- clk_adc      48000        48000
+  11.427 <-- rosc             -         5248
+  11.703 <-- led off
+  12.203 <-- led on
+  12.604 --> uptime
+  12.604 <-- dbg read_line:153 got u
+  12.605 <-- udbg read_line:153 got p
+  12.606 <-- pdbg read_line:153 got t
+  12.607 <-- tdbg read_line:153 got i
+  12.608 <-- idbg read_line:153 got m
+  12.610 <-- mdbg read_line:153 got e
+  12.611 <-- edbg read_line:153 got
+  12.612 <-- uptime: 28986 ms
+  12.703 <-- led off
+  13.203 <-- led on
+  13.703 <-- led off
+  14.203 <-- led on
+  14.604 --> uptime
+  14.606 <-- dbg read_line:153 got u
+  14.607 <-- udbg read_line:153 got p
+  14.609 <-- pdbg read_line:153 got t
+  14.609 <-- tdbg read_line:153 got i
+  14.610 <-- idbg read_line:153 got m
+  14.611 <-- mdbg read_line:153 got e
+  14.612 <-- edbg read_line:153 got
+  14.613 <-- uptime: 30987 ms
+  14.703 <-- led off
+  15.203 <-- led on
+  15.703 <-- led off
+  15.704 --> main_time_reset
+  15.705 <-- dbg read_line:153 got m
+  15.706 <-- mdbg read_line:153 got a
+  15.707 <-- adbg read_line:153 got i
+  15.708 <-- idbg read_line:153 got n
+  15.710 <-- ndbg read_line:153 got _
+  15.711 <-- _dbg read_line:153 got t
+  15.713 <-- tdbg read_line:153 got i
+  15.714 <-- idbg read_line:153 got m
+  15.715 <-- mdbg read_line:153 got e
+  15.716 <-- edbg read_line:153 got _
+  15.717 <-- _dbg read_line:153 got r
+  15.718 <-- rdbg read_line:153 got e
+  15.719 <-- edbg read_line:153 got s
+  15.720 <-- sdbg read_line:153 got e
+  15.720 <-- edbg read_line:153 got t
+  15.721 <-- tdbg read_line:153 got
+  16.202 <-- led on
+  16.703 <-- led off
+  17.202 <-- led on
+  17.702 <-- led off
+  17.903 --> main_time_exec
+  17.905 <-- dbg read_line:153 got m
+  17.907 <-- mdbg read_line:153 got a
+  17.910 <-- adbg read_line:153 got i
+  17.912 <-- idbg read_line:153 got n
+  17.914 <-- ndbg read_line:153 got _
+  17.916 <-- _dbg read_line:153 got t
+  17.918 <-- tdbg read_line:153 got i
+  17.920 <-- idbg read_line:153 got m
+  17.922 <-- mdbg read_line:153 got e
+  17.923 <-- edbg read_line:153 got _
+  17.925 <-- _dbg read_line:153 got e
+  17.927 <-- edbg read_line:153 got x
+  17.929 <-- xdbg read_line:153 got e
+  17.931 <-- edbg read_line:153 got c
+  17.933 <-- cdbg read_line:153 got
+  17.936 <-- iteration avg 5.45 us, max 497 us
+  18.203 <-- led on
+  18.702 <-- led off
+  19.104 --> calc_pi
+  19.105 <-- dbg read_line:153 got c
+  19.105 <-- cdbg read_line:153 got a
+  19.106 <-- adbg read_line:153 got l
+  19.109 <-- ldbg read_line:153 got c
+  19.110 <-- cdbg read_line:153 got _
+  19.110 <-- _dbg read_line:153 got p
+  19.112 <-- pdbg read_line:153 got i
+  19.113 <-- idbg read_line:153 got
+  26.267 <-- pi: 3.14159165
+  26.268 <-- time: 7159 ms
+  26.269 <-- led on
+  26.767 <-- led off
+  27.267 <-- led on
+  27.767 <-- led off
+  28.267 <-- led on
+  28.767 <-- led off
+  29.267 <-- led on
+  29.767 <-- led off
+  30.169 --> clk_sys_default
+  30.169 <-- dbg read_line:153 got c
+  30.170 <-- cdbg read_line:153 got l
+  30.172 <-- ldbg read_line:153 got k
+  30.173 <-- kdbg read_line:153 got _
+  30.174 <-- _dbg read_line:153 got s
+  30.176 <-- sdbg read_line:153 got y
+  30.177 <-- ydbg read_line:153 got s
+  30.178 <-- sdbg read_line:153 got _
+  30.179 <-- _dbg read_line:153 got d
+  30.180 <-- ddbg read_line:153 got e
+  30.181 <-- edbg read_line:153 got f
+  30.182 <-- fdbg read_line:153 got a
+  30.184 <-- adbg read_line:153 got u
+  30.185 <-- udbg read_line:153 got l
+  30.186 <-- ldbg read_line:153 got t
+  30.187 <-- tdbg read_line:153 got
+  30.188 <-- inf clk_sys_set:31 clk_sys 125000 kHz
+  30.267 <-- led on
+  30.767 <-- led off
+  31.267 <-- led on
+  31.267 --> clk_info
+  31.268 <-- dbg read_line:153 got c
+  31.268 <-- cdbg read_line:153 got l
+  31.269 <-- ldbg read_line:153 got k
+  31.270 <-- kdbg read_line:153 got _
+  31.272 <-- _dbg read_line:153 got i
+  31.273 <-- idbg read_line:153 got n
+  31.275 <-- ndbg read_line:153 got f
+  31.276 <-- fdbg read_line:153 got o
+  31.277 <-- odbg read_line:153 got
+  31.279 <-- signal     set_khz measured_khz
+  31.280 <-- clk_ref      12000        12001
+  31.282 <-- clk_sys     125000       125000
+  31.283 <-- clk_peri     48000        48000
+  31.285 <-- clk_usb      48000        48000
+  31.286 <-- clk_adc      48000        48000
+  31.286 <-- rosc             -         5241
+  31.767 <-- led off
+  32.267 <-- led on
+  32.267 --> calc_pi
+  32.269 <-- dbg read_line:153 got c
+  32.271 <-- cdbg read_line:153 got a
+  32.273 <-- adbg read_line:153 got l
+  32.274 <-- ldbg read_line:153 got c
+  32.275 <-- cdbg read_line:153 got _
+  32.277 <-- _dbg read_line:153 got p
+  32.278 <-- pdbg read_line:153 got i
+  32.279 <-- idbg read_line:153 got
+  35.850 <-- pi: 3.14159165
+  35.850 <-- time: 3579 ms
+  35.851 <-- led off
+  36.349 <-- led on
+  36.849 <-- led off
+  37.349 <-- led on
+  37.849 <-- led off
+  38.349 <-- led on
+итог: отправлено команд 14, принято строк 239
