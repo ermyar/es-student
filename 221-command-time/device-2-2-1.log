@@ -1,0 +1,36 @@
+задание: 2.2.1
+проект: 221-command-time
+устройство: 2e8a:000a
+серийный номер: 504434042886521C
+порт: /dev/ttyACM0
+начало: 2026-12-03T13:52:51
+   0.000 --> clk_info
+   0.037 <-- dbg read_line:108 got c
+   0.087 <-- cdbg read_line:108 got l
+   0.138 <-- ldbg read_line:108 got k
+   0.188 <-- kdbg read_line:108 got _
+   0.238 <-- _dbg read_line:108 got i
+   0.288 <-- idbg read_line:108 got n
+   0.338 <-- ndbg read_line:108 got f
+   0.388 <-- fdbg read_line:108 got o
+   0.438 <-- odbg read_line:108 got
+   0.439 <-- signal     set_khz measured_khz
+   0.440 <-- clk_ref      12000        12001
+   0.441 <-- clk_sys     125000       125001
+   0.442 <-- clk_peri    125000       125000
+   0.443 <-- clk_usb      48000        48000
+   0.444 <-- clk_adc      48000        48000
+   0.445 <-- rosc             -         5234
+   2.047 --> info
+   2.095 <-- dbg read_line:108 got i
+   2.145 <-- idbg read_line:108 got n
+   2.195 <-- ndbg read_line:108 got f
+   2.246 <-- fdbg read_line:108 got o
+   2.296 <-- odbg read_line:108 got
+   2.296 <-- project: 221-command-time
+   2.296 <-- repo: https://github.com/ermyar/es-student
+   2.296 <-- board: pico
+   2.296 <-- serial: 504434042886521C
+   2.297 <-- chip: manufacturer 0x927, part 0x0002, revision 2
+   2.297 <-- pico-sdk: 2.3.0
+итог: отправлено команд 2, принято строк 27
