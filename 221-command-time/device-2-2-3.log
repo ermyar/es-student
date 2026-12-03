@@ -1,0 +1,39 @@
+задание: 2.2.3
+проект: 221-command-time
+устройство: 2e8a:000a
+серийный номер: 504434042886521C
+порт: /dev/ttyACM0
+начало: 2026-12-03T14:58:34
+   0.000 --> calc_pi
+   0.001 <-- dbg read_line:130 got c
+   0.002 <-- cdbg read_line:130 got a
+   0.002 <-- adbg read_line:130 got l
+   0.003 <-- ldbg read_line:130 got c
+   0.003 <-- cdbg read_line:130 got _
+   0.004 <-- _dbg read_line:130 got p
+   0.005 <-- pdbg read_line:130 got i
+   0.006 <-- idbg read_line:130 got
+   1.008 --> uptime
+   3.582 <-- pi: 3.14159165
+   3.582 <-- time: 3579 ms
+   3.582 <-- led off
+   3.583 <-- dbg read_line:130 got u
+   3.584 <-- udbg read_line:130 got p
+   3.584 <-- pdbg read_line:130 got t
+   3.585 <-- tdbg read_line:130 got i
+   3.585 <-- idbg read_line:130 got m
+   3.586 <-- mdbg read_line:130 got e
+   3.587 <-- edbg read_line:130 got
+   3.587 <-- uptime: 43678 ms
+   4.082 <-- led on
+   4.582 <-- led off
+   5.082 <-- led on
+   5.582 <-- led off
+   6.082 <-- led on
+   6.581 <-- led off
+   7.081 <-- led on
+   7.581 <-- led off
+   8.081 <-- led on
+   8.582 <-- led off
+   9.081 <-- led on
+итог: отправлено команд 2, принято строк 30
